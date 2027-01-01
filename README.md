@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Stands within:** **longing** — longing is the arm thrown across a gap it cannot yet close; hiraethqing is the case where the gap can never close — longing hopes for arrival, hiraethqing must learn to live pointed.
 - **Kin in the qing-family:** **mahabbahqing** — mahabbahqing is the reed torn from the reed-bed crying to return to the Divine; hiraethqing is the same cry sung toward an earthly home — one beloved is eternal, one is gone, the ache is one ache.
 - **Companion-opposite:** **kinqing** — kinqing resumes after years with no apology for the gap; hiraethqing is the bond where there is no resuming — together they bound the pair of love-across-distance: the door that reopens and the door that is gone.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
